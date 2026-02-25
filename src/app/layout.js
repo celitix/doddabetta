@@ -24,6 +24,9 @@ const lato = Lato({
 export const metadata = {
  title: "Doddabetta Ooty | Doddabetta Peak Timing | Doddabetta Peak Ooty",
   description: "Doddabetta situated in Ooty. It is the highest mountain in Nilgiri ranges. Dodabetta Peak gives a view of an entire city. Visit peak from morning to evening",
+   alternates: {
+    canonical: "https://doddabetta.com/"
+  },
    icons: {
     icon: [
       { url: '/doddabetta-32x32.png', sizes: '32x32', type: 'image/png' },
